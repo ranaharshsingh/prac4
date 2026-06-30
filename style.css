@@ -1,0 +1,43 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: #0b0808;
+    grid-gap: 20px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    grid-template-rows: 40px 1fr 120px;
+
+    grid-template-areas: "header header"
+                          "section1 section2"
+                          "div1 div2";
+}
+header{
+    background-color: #ef8888;
+    grid-area: header;
+}
+#section1{
+    background: #28e1ee;
+    grid-area: section1;
+}
+#section2{
+    background-color: #daee3d;
+    grid-area: section2;
+}
+#div1{
+    background-color: #c73e9c;
+    grid-area: div1;
+}
+#div2{
+    background-color: #63cdaf;
+    grid-area: div2;
+}
